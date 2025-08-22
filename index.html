@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harshitha V · UX Portfolio</title>
+  <meta name="description" content="UX / UI portfolio of Harshitha V – B.Tech (IT). Projects in AI, data viz, and product design. Chennai / Salem, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0d12; --card: #11141b; --muted:#9aa3b2; --text:#e6e9ef; --brand:#4f8cff; --accent:#9bffd6;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:20px 0;}
+    .brand{display:flex;align-items:center;gap:12px}
+    .avatar{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;font-weight:700;color:#0a0f16}
+    nav{display:flex;gap:14px;flex-wrap:wrap}
+    nav a{padding:8px 12px;border:1px solid #212734;border-radius:999px;color:var(--text);}
+    nav a:hover{background:#151a23}
+
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;padding:28px;background:linear-gradient(180deg,#0b0d12 0,#0f1420 100%);border:1px solid #1b2330;border-radius:16px}
+    .hero h1{font-size:clamp(28px,4vw,40px);line-height:1.12;margin:8px 0}
+    .hero p{color:var(--muted)}
+    .pill{display:inline-flex;gap:8px;align-items:center;border:1px solid #213049;padding:6px 10px;border-radius:999px;color:#cfe0ff;background:#0f1624}
+    .cta{display:flex;gap:10px;margin-top:14px}
+    .button{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid #2a3342;background:#182132;color:#e9f1ff;font-weight:600}
+    .button.primary{background:linear-gradient(180deg,#376fff,#2f5fe6);border-color:#2751c7}
+    .button:hover{filter:brightness(1.05)}
+
+    section{margin:36px 0}
+    h2{font-size:22px;margin:0 0 12px}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+    .card{grid-column:span 12;background:var(--card);border:1px solid #1c2230;border-radius:14px;padding:18px}
+    @media(min-width:720px){.card.span6{grid-column:span 6}}
+
+    .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .tag{font-size:12px;border:1px solid #233146;color:#c0cee6;background:#0f1624;padding:4px 8px;border-radius:999px}
+    .list{display:grid;gap:6px;color:var(--muted)}
+
+    footer{border-top:1px solid #1b2230;margin-top:40px;padding-top:16px;color:#9aa6bd}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">HV</div>
+        <div>
+          <div style="font-weight:700">Harshitha V</div>
+          <div style="color:var(--muted);font-size:14px">UX / UI · B.Tech (IT) · Chennai / Salem</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#certs">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="pill">🎯 User Experience Designer · Entry-level (0–3 yrs)</span>
+        <h1>Designing intuitive, human-centered products that blend <span style="color:var(--accent)">clarity</span> with <span style="color:var(--brand)">function</span>.</h1>
+        <p>
+          Recent B.Tech (IT) graduate passionate about simplifying complex workflows through thoughtful UX. Experience spans AI-driven apps, data visualization, and IoT—turning ideas into usable, lovable products.
+        </p>
+        <div class="cta">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button" href="mailto:vharshi1414@gmail.com">Contact Me</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 8px">Snapshot</h3>
+        <div class="list">
+          <div>🎓 B.Tech (Information Technology), Sona College of Technology · CGPA 8.15</div>
+          <div>🏆 Academic Excellence Award – 2025</div>
+          <div>💬 Languages: Tamil, English, Hindi, Japanese (N5)</div>
+          <div>📍 Based in Tamil Nadu · Open to Chennai roles</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <article class="card span6">
+          <h3 style="margin-top:0">Movie Recommendation System using GenAI (2024)</h3>
+          <p style="color:var(--muted)">Chatbot-led experience that recommends movies based on user intents and feedback. Focus on conversational flow, clear affordances, and iterative usability tweaks.</p>
+          <div class="meta">
+            <span class="tag">GenAI</span><span class="tag">UX Writing</span><span class="tag">Python</span><span class="tag">Prototyping</span>
+          </div>
+        </article>
+        <article class="card span6">
+          <h3 style="margin-top:0">EV Range Analysis – Interactive Dashboard (2023)</h3>
+          <p style="color:var(--muted)">Designed data stories in Tableau to help users compare EV performance, charging, and range. Prioritized scannability, consistent visual hierarchy, and accessibility.</p>
+          <div class="meta">
+            <span class="tag">Data Viz</span><span class="tag">Tableau</span><span class="tag">Information Design</span>
+          </div>
+        </article>
+        <article class="card span6">
+          <h3 style="margin-top:0">Multimodal Deepfake Detection (2025)</h3>
+          <p style="color:var(--muted)">End-to-end product thinking for detecting fake text, images, audio, and video. Mapped user journey for analysts: upload → review → explainability → decision.</p>
+          <div class="meta">
+            <span class="tag">AI/ML</span><span class="tag">Interaction Design</span><span class="tag">Explainability</span>
+          </div>
+        </article>
+        <article class="card span6">
+          <h3 style="margin-top:0">IoT Fire Alarm (2022)</h3>
+          <p style="color:var(--muted)">Emergency alert UX using NodeMCU + Blynk app. Emphasis on clarity under stress: large status cues, single-tap actions, and redundant notifications.</p>
+          <div class="meta">
+            <span class="tag">IoT</span><span class="tag">Mobile UX</span><span class="tag">Rapid Prototype</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="card">
+        <div class="grid">
+          <div class="card" style="grid-column:span 12">
+            <strong>Design & Product</strong>
+            <div class="meta" style="margin-top:8px">
+              <span class="tag">User Research</span>
+              <span class="tag">Wireframing</span>
+              <span class="tag">Prototyping</span>
+              <span class="tag">Usability Testing</span>
+              <span class="tag">Information Architecture</span>
+            </div>
+          </div>
+          <div class="card" style="grid-column:span 12">
+            <strong>Tech</strong>
+            <div class="meta" style="margin-top:8px">
+              <span class="tag">Java</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">SQL (Basics)</span>
+              <span class="tag">Python (Basics)</span>
+            </div>
+          </div>
+          <div class="card" style="grid-column:span 12">
+            <strong>Tools</strong>
+            <div class="meta" style="margin-top:8px">
+              <span class="tag">Figma</span>
+              <span class="tag">Canva</span>
+              <span class="tag">Tableau</span>
+              <span class="tag">Git/GitHub</span>
+              <span class="tag">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience & Education</h2>
+      <div class="grid">
+        <div class="card span6">
+          <h3 style="margin-top:0">Internships</h3>
+          <ul class="list">
+            <li><strong>IBM SmartBridge</strong> – Data Analytics Intern (2023)</li>
+            <li><strong>Salesforce</strong> – Virtual Internship: Developer Super Set (2024)</li>
+          </ul>
+        </div>
+        <div class="card span6">
+          <h3 style="margin-top:0">Education</h3>
+          <ul class="list">
+            <li><strong>B.Tech – Information Technology</strong>, Sona College of Technology (2021–2025) — CGPA 8.15</li>
+            <li>HSC – 84% (2021) · SSLC – 81% (2019)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs">
+      <h2>Certifications</h2>
+      <div class="card">
+        <ul class="list">
+          <li>NPTEL – Java Programming</li>
+          <li>NPTEL – Internet of Things</li>
+          <li>Google – Data Analytics</li>
+          <li>Japanese – JLPT N5</li>
+          <li>Hindi – Rashtrabasha Praveen (DBHPS)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="awards">
+      <h2>Awards & Activities</h2>
+      <div class="card">
+        <ul class="list">
+          <li>Academic Excellence Award – 2025 (Sona College of Technology)</li>
+          <li>Black Belt in Karate; International (Mumbai) & National (Bangalore) Championship Winner</li>
+          <li>Runner-up – Volleyball, College Tournament (2022–2023)</li>
+          <li>National-level Technical Symposium (Attendee)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <div class="grid">
+          <div class="card" style="grid-column:span 12">
+            <p style="margin:0 0 8px">Let’s build something users love.</p>
+            <div class="meta">
+              <a class="button" href="mailto:vharshi1414@gmail.com">📧 vharshi1414@gmail.com</a>
+              <a class="button" href="tel:+919842771414">📱 +91 98427 71414</a>
+              <a class="button" target="_blank" href="https://www.linkedin.com/in/8aaa6a267">🔗 LinkedIn</a>
+              <a class="button" target="_blank" href="https://github.com/vharshi1414">💻 GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> · Designed & coded by Harshitha V
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
